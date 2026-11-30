@@ -2,6 +2,27 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## 0.7.0
+
+([Full Changelog](https://github.com/jtpio/jupyterlab-browser-ai/compare/v0.6.0...0a2a1152c4d9e6415c1d8b28645aff9b020a80b5))
+
+### Maintenance and upkeep improvements
+
+- Update dependencies [#26](https://github.com/jtpio/jupyterlab-browser-ai/pull/26) ([@jtpio](https://github.com/jtpio))
+- Update dependencies [#25](https://github.com/jtpio/jupyterlab-browser-ai/pull/25) ([@jtpio](https://github.com/jtpio))
+- Update dependencies [#23](https://github.com/jtpio/jupyterlab-browser-ai/pull/23) ([@jtpio](https://github.com/jtpio))
+
+### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/jtpio/jupyterlab-browser-ai/graphs/contributors?from=2026-03-11&to=2026-11-30&type=c))
+
+@jtpio ([activity](https://github.com/search?q=repo%3Ajtpio%2Fjupyterlab-browser-ai+involves%3Ajtpio+updated%3A2026-03-11..2026-11-30&type=Issues))
+
+<!-- <END NEW CHANGELOG ENTRY> -->
+
 ## 0.6.0
 
 ([Full Changelog](https://github.com/jtpio/jupyterlab-browser-ai/compare/v0.5.2...a4e2eee1b612333140c6c2e746eae11a889b2981))
@@ -35,8 +56,6 @@ See [our definition of contributors](https://github-activity.readthedocs.io/en/l
 ([GitHub contributors page for this release](https://github.com/jtpio/jupyterlab-browser-ai/graphs/contributors?from=2025-10-29&to=2026-03-11&type=c))
 
 @jakobhoeg ([activity](https://github.com/search?q=repo%3Ajtpio%2Fjupyterlab-browser-ai+involves%3Ajakobhoeg+updated%3A2025-10-29..2026-03-11&type=Issues)) | @jtpio ([activity](https://github.com/search?q=repo%3Ajtpio%2Fjupyterlab-browser-ai+involves%3Ajtpio+updated%3A2025-10-29..2026-03-11&type=Issues))
-
-<!-- <END NEW CHANGELOG ENTRY> -->
 
 ## 0.5.2
 
